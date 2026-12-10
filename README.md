@@ -105,8 +105,6 @@ Separei meus certificados por área para facilitar a consulta. Clique no nome pa
 - Acelerando a Transição para a Economia Circular — Jun/2026
 - Edição de Vídeos com Adobe Premiere — Jul/2026
 
-*Instituição: SENAI São Caetano do Sul – Cyber e IA. Links dos certificados a adicionar.*
-
 </details>
 
 ## 📊 Meu GitHub

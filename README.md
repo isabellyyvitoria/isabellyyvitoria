@@ -28,6 +28,9 @@ Fundado e publicado em dezembro de 2026, o projeto concentra vagas das sete cida
 
 - 📂 **[redes](https://isabellyyvitoria.github.io/redes/)** — documentação da minha formação técnica, com certificações e badges verificáveis.
 - 📡 **[ping](https://isabellyyvitoria.github.io/ping/)** — simulador de diagnóstico de rede.
+- 🧮 **[subnet](https://isabellyyvitoria.github.io/subnet/)** — Calculadora Visual de Sub-rede IPv4, com bits de rede e host, máscara, broadcast e divisão em sub-redes.
+- 🎧 **[suporte](https://isabellyyvitoria.github.io/suporte/)** — Você é o Suporte?, simulação de plantão com triagem e diagnóstico de chamados.
+- 🛡️ **[detector](https://isabellyyvitoria.github.io/detector/)** — Detector de Vagas Suspeitas, ferramenta para reconhecer sinais de alerta em oportunidades profissionais.
 
 ## 🧰 Tecnologias que estudo
 

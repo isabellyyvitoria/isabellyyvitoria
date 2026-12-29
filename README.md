@@ -16,7 +16,11 @@ Sou **técnica em Redes de Computadores pelo SENAI** e fundadora do **TIABC Vaga
 
 **O ABC tem vagas de TI. Agora elas vão ter um endereço.** 💙
 
-Vagas de tecnologia das sete cidades do ABC Paulista em um só lugar, para estudantes, iniciantes e profissionais da área, com a seção **Para estudar** no site.
+Projeto que fundei e publiquei em **dezembro de 2026** para reunir, em um só lugar, vagas de tecnologia das sete cidades do ABC Paulista: Santo André, São Bernardo do Campo, São Caetano do Sul, Diadema, Mauá, Ribeirão Pires e Rio Grande da Serra.
+
+É feito para estudantes, iniciantes, quem busca a primeira oportunidade, profissionais da área e quem está em transição de carreira. No site, a seção **Para estudar** reúne e-books, miniaulas e análise de currículo para ajudar nessa preparação.
+
+Empresas também podem divulgar suas vagas e apresentar oportunidades para quem está começando ou já atua com tecnologia na região.
 
 <div align="center">
 <a href="https://tiabcvagas.com.br" title="Site"><img src="https://cdn.simpleicons.org/googlechrome/8b949e" alt="Site" width="22" height="22"/></a>&nbsp;&nbsp;<a href="https://github.com/isabellyyvitoria/tiabcvagas" title="Apresentação"><img src="https://cdn.simpleicons.org/github/8b949e" alt="Apresentação" width="22" height="22"/></a>&nbsp;&nbsp;<a href="https://www.instagram.com/tiabcvagas" title="Instagram"><img src="https://cdn.simpleicons.org/instagram/8b949e" alt="Instagram" width="22" height="22"/></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/company/tiabcvagas" title="LinkedIn"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="22" height="22"/></a>&nbsp;&nbsp;<a href="https://www.tiktok.com/@tiabc.vagas" title="TikTok"><img src="https://cdn.simpleicons.org/tiktok/8b949e" alt="TikTok" width="22" height="22"/></a>&nbsp;&nbsp;<a href="mailto:tiabcvagas@gmail.com" title="E-mail"><img src="https://cdn.simpleicons.org/gmail/8b949e" alt="E-mail" width="22" height="22"/></a>

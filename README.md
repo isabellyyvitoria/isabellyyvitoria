@@ -64,6 +64,29 @@ Acredito que cada projeto é uma oportunidade de aprender algo novo e evoluir um
 | **[ping](https://isabellyyvitoria.github.io/ping/)** | Simulador de diagnóstico de rede para praticar a investigação de falhas de conectividade. | Redes, diagnóstico e conectividade |
 | **[TIABC Vagas](https://github.com/isabellyyvitoria/tiabcvagas)** | Apresentação pública do projeto que fundei: vagas de tecnologia das sete cidades do ABC Paulista. Site: [tiabcvagas.com.br](https://tiabcvagas.com.br) | Produto, comunidade e carreira em tecnologia |
 
+## 💼 TIABC Vagas
+
+<div align="center">
+
+**O ABC tem vagas de TI. Agora elas vão ter um endereço.** 💙
+
+</div>
+
+O **TIABC Vagas** é o projeto que fundei e publiquei em **dezembro de 2026** para reunir, em um só lugar, vagas de tecnologia das sete cidades do ABC Paulista: Santo André, São Bernardo do Campo, São Caetano do Sul, Diadema, Mauá, Ribeirão Pires e Rio Grande da Serra.
+
+É para estudantes, iniciantes, quem busca a primeira oportunidade, profissionais de tecnologia e quem está em transição de carreira, com foco em emprego, estágio e jovem aprendiz. No site também tem a seção **Para estudar**, com e-books, miniaulas e análise de currículo para quem está se preparando para entrar ou crescer na área. 📚
+
+<div align="center">
+
+[![Site](https://img.shields.io/badge/SITE-tiabcvagas.com.br-0A2540?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tiabcvagas.com.br)
+[![Apresentação no GitHub](https://img.shields.io/badge/APRESENTA%C3%87%C3%83O%20NO%20GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=00C8FF)](https://github.com/isabellyyvitoria/tiabcvagas)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-%40tiabcvagas-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/tiabcvagas)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/tiabcvagas)
+[![TikTok](https://img.shields.io/badge/TIKTOK-%40tiabc.vagas-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@tiabc.vagas)
+[![E-mail](https://img.shields.io/badge/E--MAIL-tiabcvagas%40gmail.com-0A2540?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tiabcvagas@gmail.com)
+
+</div>
+
 ## 🎓 Certificações e badges
 
 Minhas certificações aparecem aqui com as badges de verdade. Clique em uma badge para verificar no Credly, direto na fonte. 🏅

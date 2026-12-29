@@ -58,11 +58,17 @@ Acredito que cada projeto é uma oportunidade de aprender algo novo e evoluir um
 
 ## 🚀 Projetos
 
-| Projeto | O que é | Tecnologias e áreas |
-|---|---|---|
-| **[redes](https://isabellyyvitoria.github.io/redes/)** | Documentação navegável da minha formação técnica: 17 projetos nos quatro semestres, certificações e badges verificáveis. | Linux, roteamento, data center, nuvem, firewall, monitoramento e cibersegurança |
-| **[ping](https://isabellyyvitoria.github.io/ping/)** | Simulador de diagnóstico de rede para praticar a investigação de falhas de conectividade. | Redes, diagnóstico e conectividade |
-| **[TIABC Vagas](https://github.com/isabellyyvitoria/tiabcvagas)** | Apresentação pública do projeto que fundei: vagas de tecnologia das sete cidades do ABC Paulista. Site: [tiabcvagas.com.br](https://tiabcvagas.com.br) | Produto, comunidade e carreira em tecnologia |
+### 📂 [redes](https://isabellyyvitoria.github.io/redes/)
+
+Documentação navegável da minha formação técnica, com 17 projetos nos quatro semestres, certificações e badges verificáveis.
+
+### 📡 [ping](https://isabellyyvitoria.github.io/ping/)
+
+Simulador de diagnóstico de rede para praticar a investigação de falhas de conectividade.
+
+### 💼 [TIABC Vagas](https://github.com/isabellyyvitoria/tiabcvagas)
+
+Apresentação pública do projeto que fundei, com vagas de tecnologia das sete cidades do ABC Paulista. Site: [tiabcvagas.com.br](https://tiabcvagas.com.br)
 
 ## 💼 TIABC Vagas
 

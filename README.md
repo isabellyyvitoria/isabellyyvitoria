@@ -23,7 +23,7 @@ São 17 projetos nos quatro semestres, 10 certificações e 8 certificados compl
 
 - **[redes](https://isabellyyvitoria.github.io/redes/)** — documentação navegável da formação técnica: Linux, roteamento, serviços de rede, data center, nuvem, firewall, monitoramento e cibersegurança, com certificações e badges verificáveis.
 - **[ping](https://isabellyyvitoria.github.io/ping/)** — simulador de diagnóstico de rede para praticar a investigação de falhas de conectividade.
-- **[TIABC Vagas](https://tiabcvagas.com.br)** — plataforma de vagas de tecnologia do ABC Paulista, projeto que fundei e desenvolvo desde outubro de 2026.
+- **[TIABC Vagas](https://tiabcvagas.com.br)** — plataforma de vagas de tecnologia do ABC Paulista, projeto que fundei e desenvolvo desde dezembro de 2026.
 
 ## Tecnologias e áreas de estudo
 

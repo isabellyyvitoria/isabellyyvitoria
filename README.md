@@ -77,9 +77,26 @@ Clique em uma badge para verificar no Credly. 🏅
 
 </div>
 
-**✨ Certificados complementares do SENAI**
+**✨ Certificados complementares**
 
-<sub>Edição de Vídeos com Adobe Premiere · FluêncIA · Excel Básico · Ética na IA · Desvendando a Indústria 4.0 · Descarbonização · Segurança no Trabalho · Economia Circular</sub>
+<table align="center">
+<tr>
+<td align="center" width="50%">🎬<br/><strong>Edição de Vídeos com Adobe Premiere</strong><br/><sub>SENAI · Edição de vídeo</sub></td>
+<td align="center" width="50%">🤖<br/><strong>FluêncIA</strong><br/><sub>SENAI · Inteligência artificial</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%">📊<br/><strong>Excel Básico</strong><br/><sub>SENAI · Planilhas</sub></td>
+<td align="center" width="50%">⚖️<br/><strong>Ética na IA</strong><br/><sub>SENAI · Inteligência artificial</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%">🏭<br/><strong>Desvendando a Indústria 4.0</strong><br/><sub>SENAI · Indústria</sub></td>
+<td align="center" width="50%">🌱<br/><strong>Descarbonização</strong><br/><sub>SENAI · Sustentabilidade</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%">🦺<br/><strong>Segurança no Trabalho</strong><br/><sub>SENAI · Segurança do trabalho</sub></td>
+<td align="center" width="50%">♻️<br/><strong>Economia Circular</strong><br/><sub>SENAI · Sustentabilidade</sub></td>
+</tr>
+</table>
 
 ---
 

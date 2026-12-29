@@ -1,39 +1,161 @@
-# Isabelly Santos
+<div align="center">
 
-Técnica em Redes de Computadores pelo SENAI e fundadora do [TIABC Vagas](https://tiabcvagas.com.br), projeto que reúne vagas de tecnologia do ABC Paulista. Em 2027, vou fazer Ciência de Dados.
+# Isabelly Vitória 👩🏻‍💻
 
-Minha formação é voltada para infraestrutura, redes, segurança e nuvem. Aqui registro projetos e documentação do que estudo e construo nessas áreas.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=00C8FF&center=true&vCenter=true&width=700&lines=T%C3%A9cnica+em+Redes+de+Computadores;Fundadora+do+TIABC+Vagas;Redes%2C+seguran%C3%A7a+e+Cloud;Ci%C3%AAncia+de+Dados+em+2027" alt="Apresentação animada" />
 
-## Formação e certificações
+<div align="center">
 
-A documentação completa da minha formação em Redes de Computadores está publicada e pode ser navegada por semestre:
+<a href="https://www.linkedin.com/in/isabellysvantos/">
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="35"/>
+</a>
+<a href="https://github.com/isabellyyvitoria">
+  <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=00C8FF" alt="GitHub" height="35"/>
+</a>
+<a href="https://www.credly.com/users/isabelly-santos.780be833/badges/credly">
+  <img src="https://img.shields.io/badge/CREDLY-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" height="35"/>
+</a>
 
-**[Redes de Computadores — documentação da formação](https://isabellyyvitoria.github.io/redes/)**
+</div>
+</div>
 
-São 17 projetos nos quatro semestres, 10 certificações e 8 certificados complementares. Oito certificações têm badge verificável no Credly:
+---
 
-- **Cisco** — CCNA Introduction to Networks; CCNA Switching, Routing and Wireless; CCNA Enterprise Networking; Digital Awareness; Introduction to Modern AI
-- **Fortinet** — FortiGate 7.6 Operator; NSE 3; Cybersecurity Associate
-- **AWS** — AWS Academy Graduate Cloud Foundations
-- **SENAI** — Por Dentro da Segurança Cibernética
+## 👋 Oi! Seja bem-vindo(a) ao meu perfil!
 
-**[Ver minhas badges no Credly](https://www.credly.com/users/isabelly-santos.780be833/badges/credly)**
+Sou **técnica em Redes de Computadores pelo SENAI** e **fundadora do [TIABC Vagas](https://tiabcvagas.com.br)**, projeto que fundei e publiquei em **dezembro de 2026** para reunir vagas de tecnologia do ABC Paulista em um só lugar.
 
-## Projetos
+Gosto de aprender como as coisas funcionam por trás das telas: redes, servidores, segurança e computação em nuvem. Por isso, coloco o que aprendo em prática por meio de laboratórios, projetos e documentação.
 
-- **[redes](https://isabellyyvitoria.github.io/redes/)** — documentação navegável da formação técnica: Linux, roteamento, serviços de rede, data center, nuvem, firewall, monitoramento e cibersegurança, com certificações e badges verificáveis.
-- **[ping](https://isabellyyvitoria.github.io/ping/)** — simulador de diagnóstico de rede para praticar a investigação de falhas de conectividade.
-- **[TIABC Vagas](https://tiabcvagas.com.br)** — plataforma de vagas de tecnologia do ABC Paulista, projeto que fundei e desenvolvo desde dezembro de 2026.
+📚 **O que estou construindo**
 
-## Tecnologias e áreas de estudo
+- 🌐 Redes e infraestrutura de TI, com documentação completa da minha formação.
+- ☁️ Computação em nuvem e automação com AWS, Azure e Terraform.
+- 🔐 Segurança digital, firewall e cibersegurança prática.
+- 💼 O TIABC Vagas, plataforma de vagas de tecnologia do ABC Paulista.
+- 📊 Em 2027, vou fazer Ciência de Dados.
 
-Redes e segurança: Cisco, Fortinet, pfSense, TCP/IP e VLAN.
+Acredito que cada projeto é uma oportunidade de aprender algo novo e evoluir um pouco mais. 🚀
 
-Nuvem e infraestrutura: AWS, Azure e Terraform.
+## 🧰 Tecnologias que estudo
 
-Sistemas e monitoramento: Linux/Debian, Windows Server, Nginx, Zabbix e Grafana.
+**🌐 Redes e segurança**
 
-## Contato
+![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=flat-square&logo=cisco&logoColor=white)
+![Fortinet](https://img.shields.io/badge/Fortinet-EE3124?style=flat-square&logo=fortinet&logoColor=white)
+![pfSense](https://img.shields.io/badge/pfSense-212121?style=flat-square&logo=pfsense&logoColor=white)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-00599C?style=flat-square)
+![VLAN](https://img.shields.io/badge/VLAN-0078D4?style=flat-square)
 
-- LinkedIn: [linkedin.com/in/isabellysvantos](https://www.linkedin.com/in/isabellysvantos)
-- Credly: [credly.com/users/isabelly-santos.780be833](https://www.credly.com/users/isabelly-santos.780be833/badges/credly)
+**☁️ Cloud e automação**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
+![Microsoft Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+
+**💻 Sistemas e monitoramento**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4?style=flat-square&logo=windows&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Zabbix](https://img.shields.io/badge/Zabbix-DC382D?style=flat-square&logo=zabbix&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+
+## 🚀 Projetos
+
+| Projeto | O que é | Tecnologias e áreas |
+|---|---|---|
+| **[redes](https://isabellyyvitoria.github.io/redes/)** | Documentação navegável da minha formação técnica: 17 projetos nos quatro semestres, certificações e badges verificáveis. | Linux, roteamento, data center, nuvem, firewall, monitoramento e cibersegurança |
+| **[ping](https://isabellyyvitoria.github.io/ping/)** | Simulador de diagnóstico de rede para praticar a investigação de falhas de conectividade. | Redes, diagnóstico e conectividade |
+| **[TIABC Vagas](https://github.com/isabellyyvitoria/tiabcvagas)** | Apresentação pública do projeto que fundei: vagas de tecnologia das sete cidades do ABC Paulista. Site: [tiabcvagas.com.br](https://tiabcvagas.com.br) | Produto, comunidade e carreira em tecnologia |
+
+## 🎓 Certificações e badges
+
+Minhas certificações aparecem aqui com as badges de verdade. Clique em uma badge para verificar no Credly, direto na fonte. 🏅
+
+### 🌐 Cisco
+
+<div align="center">
+
+<a href="https://www.credly.com/badges/122cf342-ecf0-4d64-ae10-4e7df708ec2e"><img src="https://images.credly.com/size/340x340/images/70d71df5-f3dc-4380-9b9d-f22513a70417/CCNAITN__1_.png" alt="CCNA: Introduction to Networks" width="110"/></a>
+<a href="https://www.credly.com/badges/91053f61-dbd9-4076-a145-e22bb98e597c"><img src="https://images.credly.com/size/340x340/images/f4ccdba9-dd65-4349-baad-8f05df116443/CCNASRWE__1_.png" alt="CCNA: Switching, Routing, and Wireless Essentials" width="110"/></a>
+<a href="https://www.credly.com/badges/a39f7ae2-8573-444f-aa10-670f51e6de32"><img src="https://images.credly.com/size/340x340/images/0a6d331e-8abf-4272-a949-33f754569a76/CCNAENSA__1_.png" alt="CCNA: Enterprise Networking, Security, and Automation" width="110"/></a>
+<a href="https://www.credly.com/badges/5e0bba61-b3ce-4473-a6fd-1db624d5f14b"><img src="https://images.credly.com/size/340x340/images/29e7c859-4719-4081-a12f-6bdc073a43d2/image.png" alt="Digital Awareness" width="110"/></a>
+<a href="https://www.credly.com/badges/764fcc9e-ef9a-431a-9711-d4ef65a1deca"><img src="https://images.credly.com/size/340x340/images/e2d12302-10f9-40d4-8ff1-066a7008b61d/blob" alt="Introduction to Modern AI" width="110"/></a>
+
+</div>
+
+- **CCNA: Introduction to Networks**
+- **CCNA: Switching, Routing, and Wireless Essentials**
+- **CCNA: Enterprise Networking, Security, and Automation**
+- **Digital Awareness**
+- **Introduction to Modern AI**
+
+### 🔐 Fortinet
+
+<div align="center">
+
+<a href="https://www.credly.com/badges/b79e45ca-8352-4bd7-bb4c-9b207822a862"><img src="https://images.credly.com/size/340x340/images/453a3ef3-b400-4840-91b1-2f1f5157e015/blob" alt="Fortinet FortiGate 7.6 Operator" width="110"/></a>
+<a href="https://www.credly.com/badges/d797cd89-7282-4f6f-b45a-01572ba77cb2"><img src="https://images.credly.com/size/340x340/images/7ca06297-1543-4ed2-b9fc-7f0af8635700/blob" alt="Fortinet NSE 3 Certified in Cybersecurity" width="110"/></a>
+
+</div>
+
+- **Fortinet FortiGate 7.6 Operator**
+- **Fortinet NSE 3 Certified in Cybersecurity**
+- **Cybersecurity Associate**
+
+### ☁️ AWS
+
+<div align="center">
+
+<a href="https://www.credly.com/badges/494998cd-5068-476c-ae2b-0fa5d91d1c42"><img src="https://images.credly.com/size/340x340/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" alt="AWS Academy Graduate — Cloud Foundations" width="110"/></a>
+
+</div>
+
+- **AWS Academy Graduate — Cloud Foundations**
+
+### 📚 SENAI
+
+- **Por Dentro da Segurança Cibernética**
+
+<details>
+<summary><strong>✨ Certificados complementares do SENAI</strong></summary>
+
+- Edição de Vídeos com Adobe Premiere
+- FluêncIA
+- Excel Básico
+- Ética na IA
+- Desvendando a Indústria 4.0
+- Descarbonização
+- Segurança no Trabalho
+- Economia Circular
+
+</details>
+
+<div align="center">
+
+[![Ver todas as badges no Credly](https://img.shields.io/badge/Ver%20todas%20as%20badges%20no%20Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/isabelly-santos.780be833/badges/credly)
+
+</div>
+
+## 📊 Meu GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=isabellyyvitoria&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00C8FF&icon_color=00C8FF&text_color=C9D1D9" alt="Estatísticas do GitHub" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=isabellyyvitoria&layout=compact&hide_border=true&bg_color=0D1117&title_color=00C8FF&text_color=C9D1D9" alt="Linguagens mais utilizadas" />
+
+</div>
+
+---
+
+<div align="center">
+
+**Um passo de cada vez, sempre aprendendo. 💙**
+
+[![LinkedIn](https://img.shields.io/badge/Vamos%20nos%20conectar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isabellysvantos/)
+[![Credly](https://img.shields.io/badge/Minhas%20badges%20no%20Credly-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/isabelly-santos.780be833/badges/credly)
+
+</div>

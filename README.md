@@ -19,15 +19,7 @@ Sou **técnica em Redes de Computadores pelo SENAI** e fundadora do **TIABC Vaga
 Vagas de tecnologia das sete cidades do ABC Paulista em um só lugar, para estudantes, iniciantes e profissionais da área, com a seção **Para estudar** no site.
 
 <div align="center">
-
-[![Site](https://img.shields.io/badge/Site-tiabcvagas.com.br-1f2a44?style=flat-square&logo=googlechrome&logoColor=white)](https://tiabcvagas.com.br)
-[![Apresentação](https://img.shields.io/badge/Apresenta%C3%A7%C3%A3o-GitHub-1f2a44?style=flat-square&logo=github&logoColor=white)](https://github.com/isabellyyvitoria/tiabcvagas)
-[![Instagram](https://img.shields.io/badge/Instagram-%40tiabcvagas-1f2a44?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/tiabcvagas)
-<br/>
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-TIABC%20Vagas-1f2a44?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/tiabcvagas)
-[![TikTok](https://img.shields.io/badge/TikTok-%40tiabc.vagas-1f2a44?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@tiabc.vagas)
-[![E-mail](https://img.shields.io/badge/E--mail-tiabcvagas%40gmail.com-1f2a44?style=flat-square&logo=gmail&logoColor=white)](mailto:tiabcvagas@gmail.com)
-
+<sub>[Site](https://tiabcvagas.com.br) · [Apresentação](https://github.com/isabellyyvitoria/tiabcvagas) · [Instagram](https://www.instagram.com/tiabcvagas) · [LinkedIn](https://www.linkedin.com/company/tiabcvagas) · [TikTok](https://www.tiktok.com/@tiabc.vagas) · [E-mail](mailto:tiabcvagas@gmail.com)</sub>
 </div>
 
 ## 🚀 Projetos

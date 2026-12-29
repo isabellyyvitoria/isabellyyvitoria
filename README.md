@@ -16,9 +16,9 @@ Sou **técnica em Redes de Computadores pelo SENAI** e fundadora do **TIABC Vaga
 
 **O ABC tem vagas de TI. Agora elas vão ter um endereço.** 💙
 
-Fundei e publiquei o TIABC Vagas em **dezembro de 2026**. Nele, junto vagas de TI das sete cidades do ABC em um lugar só, para ajudar quem está começando na área ou procurando uma vaga por aqui.
+Criei o TIABC Vagas porque vaga de TI no ABC ficava espalhada em um monte de lugar, e era difícil achar as daqui. Fundei e publiquei o projeto em **dezembro de 2026** e comecei a juntar as vagas das sete cidades em um lugar só.
 
-No site também tem a parte **Para estudar**, com e-books, miniaulas e análise de currículo. E as empresas podem divulgar as vagas delas por lá.
+Ele é para quem está começando, procurando a primeira oportunidade ou já trabalha na área e quer procurar vaga por aqui. No site também tem a parte **Para estudar**, com e-books, miniaulas e análise de currículo, e as empresas podem divulgar as vagas delas por lá. Sou eu que cuido das redes sociais do projeto também.
 
 <div align="center">
 <a href="https://tiabcvagas.com.br" title="Site"><img src="https://cdn.simpleicons.org/googlechrome/8b949e" alt="Site" width="22" height="22"/></a>&nbsp;&nbsp;<a href="https://github.com/isabellyyvitoria/tiabcvagas" title="Apresentação"><img src="https://cdn.simpleicons.org/github/8b949e" alt="Apresentação" width="22" height="22"/></a>&nbsp;&nbsp;<a href="https://www.instagram.com/tiabcvagas" title="Instagram"><img src="https://cdn.simpleicons.org/instagram/8b949e" alt="Instagram" width="22" height="22"/></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/company/tiabcvagas" title="LinkedIn"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="22" height="22"/></a>&nbsp;&nbsp;<a href="https://www.tiktok.com/@tiabc.vagas" title="TikTok"><img src="https://cdn.simpleicons.org/tiktok/8b949e" alt="TikTok" width="22" height="22"/></a>&nbsp;&nbsp;<a href="mailto:tiabcvagas@gmail.com" title="E-mail"><img src="https://cdn.simpleicons.org/gmail/8b949e" alt="E-mail" width="22" height="22"/></a>

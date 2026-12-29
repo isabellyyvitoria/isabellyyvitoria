@@ -77,12 +77,9 @@ Clique em uma badge para verificar no Credly. 🏅
 
 </div>
 
-<details>
-<summary><strong>✨ Certificados complementares do SENAI</strong></summary>
+**✨ Certificados complementares do SENAI**
 
-Edição de Vídeos com Adobe Premiere · FluêncIA · Excel Básico · Ética na IA · Desvendando a Indústria 4.0 · Descarbonização · Segurança no Trabalho · Economia Circular
-
-</details>
+<sub>Edição de Vídeos com Adobe Premiere · FluêncIA · Excel Básico · Ética na IA · Desvendando a Indústria 4.0 · Descarbonização · Segurança no Trabalho · Economia Circular</sub>
 
 ---
 

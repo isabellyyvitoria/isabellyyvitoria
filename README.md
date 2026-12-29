@@ -19,7 +19,7 @@ Sou **técnica em Redes de Computadores pelo SENAI** e fundadora do **TIABC Vaga
 Vagas de tecnologia das sete cidades do ABC Paulista em um só lugar, para estudantes, iniciantes e profissionais da área, com a seção **Para estudar** no site.
 
 <div align="center">
-<sub>[Site](https://tiabcvagas.com.br) · [Apresentação](https://github.com/isabellyyvitoria/tiabcvagas) · [Instagram](https://www.instagram.com/tiabcvagas) · [LinkedIn](https://www.linkedin.com/company/tiabcvagas) · [TikTok](https://www.tiktok.com/@tiabc.vagas) · [E-mail](mailto:tiabcvagas@gmail.com)</sub>
+<a href="https://tiabcvagas.com.br" title="Site"><img src="https://cdn.simpleicons.org/googlechrome/8b949e" alt="Site" width="22" height="22"/></a>&nbsp;&nbsp;<a href="https://github.com/isabellyyvitoria/tiabcvagas" title="Apresentação"><img src="https://cdn.simpleicons.org/github/8b949e" alt="Apresentação" width="22" height="22"/></a>&nbsp;&nbsp;<a href="https://www.instagram.com/tiabcvagas" title="Instagram"><img src="https://cdn.simpleicons.org/instagram/8b949e" alt="Instagram" width="22" height="22"/></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/company/tiabcvagas" title="LinkedIn"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="22" height="22"/></a>&nbsp;&nbsp;<a href="https://www.tiktok.com/@tiabc.vagas" title="TikTok"><img src="https://cdn.simpleicons.org/tiktok/8b949e" alt="TikTok" width="22" height="22"/></a>&nbsp;&nbsp;<a href="mailto:tiabcvagas@gmail.com" title="E-mail"><img src="https://cdn.simpleicons.org/gmail/8b949e" alt="E-mail" width="22" height="22"/></a>
 </div>
 
 ## 🚀 Projetos

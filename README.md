@@ -1,6 +1,6 @@
 <div align="center">
 
-# Isabelly Vitória 👩🏻‍💻
+# Isabelly Santos 👩🏻‍💻
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2800&pause=900&color=00C8FF&center=true&vCenter=true&width=430&lines=T%C3%A9cnica+em+Redes+de+Computadores;Fundadora+do+TIABC+Vagas;Ci%C3%AAncia+de+Dados+em+2027" alt="Apresentação animada" />
 

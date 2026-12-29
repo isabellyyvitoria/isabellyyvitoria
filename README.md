@@ -6,15 +6,9 @@
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/isabellysvantos/">
-  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="35"/>
-</a>
-<a href="https://github.com/isabellyyvitoria">
-  <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=00C8FF" alt="GitHub" height="35"/>
-</a>
-<a href="https://www.credly.com/users/isabelly-santos.780be833/badges/credly">
-  <img src="https://img.shields.io/badge/CREDLY-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" height="35"/>
-</a>
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isabellysvantos/)
+[![GitHub](https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=00C8FF)](https://github.com/isabellyyvitoria)
+[![Credly](https://img.shields.io/badge/CREDLY-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/isabelly-santos.780be833/badges/credly)
 
 </div>
 </div>
